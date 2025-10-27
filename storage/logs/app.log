@@ -1,0 +1,2 @@
+[2025-10-27 08:59:31] Error: [8192] PDO::exec(): Passing null to parameter #1 ($statement) of type string is deprecated in /var/www/html/url_backend/connection/createtable.php on line 10
+

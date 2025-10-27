@@ -1,0 +1,13 @@
+{
+    "name": "adamsrolly7/myporfoilo_backend",
+    "description": "This is my portfoilo backend",
+    "authors": [
+        {
+            "name": "Roland Adams",
+            "email": "adamsrolly7@gmail.com"
+        }
+    ],
+    "require": {
+        "vlucas/phpdotenv": "^5.6"
+    }
+}
